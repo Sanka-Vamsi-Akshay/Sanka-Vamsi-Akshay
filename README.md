@@ -64,7 +64,7 @@ I'm a final-year B.Tech student specializing in **Artificial Intelligence & Data
 | Tech Titans 2K26 | 🥇 1st Prize — Technical Quiz | St. Theresa College |
 | Tech Titans 2K26 | 🥈 2nd Prize — Code Debugging | St. Theresa College |
 | Celestra 2K26 | 🥇 1st Prize — Code Sprint | C. R. Reddy College |
-| CodeNow Training Program | 🌟 Best Performance Recognition | — |
+| CodeNow Training Program | 🌟 Best Performance Recognition | Ramachandra College of Engineering |
 
 ## 🧩 Problem Solving
 
