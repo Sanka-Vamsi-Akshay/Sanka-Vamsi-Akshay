@@ -50,7 +50,7 @@ I'm a final-year B.Tech student specializing in **Artificial Intelligence & Data
 
 | Project | Focus |
 | --- | --- |
-| 🛡️ **Sentinel — Botnet Detection** | Botnet detection and cybersecurity |
+| 🛡️ **Sentinel — Botnet Detection** | Botnet detection in networkflow |
 | 🔬 **Hypotheses Generation and Evaluation System** | Hypothesis generation and evaluation |
 
 <!-- Add links to your project repositories when available. -->
